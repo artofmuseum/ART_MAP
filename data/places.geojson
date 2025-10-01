@@ -1,0 +1,119 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ayasofya",
+        "era": "byzantine",
+        "status": "extant",
+        "description": "İmparator I. Justinianus tarafından 6. yüzyılda inşa edildi.",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Hagia_Sophia_Mars_2013.jpg/320px-Hagia_Sophia_Mars_2013.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [28.9799, 41.0086]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Süleymaniye Camii",
+        "era": "ottoman",
+        "status": "extant",
+        "description": "Mimar Sinan'ın kalfalık eseri (1550-1557).",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/S%C3%BCleymaniye_Mosque%2C_Istanbul_%28HDR%29.jpg/320px-S%C3%BCleymaniye_Mosque%2C_Istanbul_%28HDR%29.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [28.9636, 41.0163]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yerebatan Sarnıcı",
+        "era": "byzantine",
+        "status": "extant",
+        "description": "6. yüzyılda Bizans döneminde inşa edilen büyük sarnıç.",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Yerebatan_Sarnici_Basilica_Cistern-2.jpg/320px-Yerebatan_Sarnici_Basilica_Cistern-2.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [28.9779, 41.0084]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hipodrom (At Meydanı)",
+        "era": "roman",
+        "status": "destroyed",
+        "description": "Roma ve Bizans dönemlerinde hipodrom; yapının çoğu günümüze ulaşmamıştır.",
+        "mediaUrl": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [28.9768, 41.0053]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kadıköy (Kalkedon) Antik Yerleşimi",
+        "era": "ancient",
+        "status": "underground",
+        "description": "Antik Kalkedon yerleşiminin bazı kalıntıları yer altındadır.",
+        "mediaUrl": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.0250, 40.9900]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Topkapı Sarayı",
+        "era": "ottoman",
+        "status": "extant",
+        "description": "Osmanlı İmparatorluğu'nun idare ve eğitim merkezi.",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Topkapi_Palace_Seen_From_Bosphorus.jpg/320px-Topkapi_Palace_Seen_From_Bosphorus.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [28.9849, 41.0130]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Çatalhöyük (Örnek Türkiye Geneli)",
+        "era": "mound",
+        "status": "underground",
+        "description": "Konya yakınlarında Neolitik yerleşim (Türkiye geneli görünüm için örnek).",
+        "mediaUrl": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [32.8290, 37.2090]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Theodosius Surları (kesit)",
+        "era": "byzantine",
+        "status": "extant",
+        "description": "İstanbul kara surlarının bir kesiti.",
+        "mediaUrl": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [28.9350, 41.0280]
+      }
+    }
+  ]
+}
+
+

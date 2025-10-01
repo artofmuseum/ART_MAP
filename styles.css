@@ -1,0 +1,83 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  border-bottom: 1px solid #e5e7eb;
+  z-index: 1000;
+}
+
+.header-inner {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: 10px 12px;
+}
+
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.brand-text .title { font-weight: 700; font-size: 16px; }
+.brand-text .subtitle { font-size: 12px; color: #6b7280; }
+
+#map {
+  position: absolute;
+  top: 110px; /* header height */
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.controls-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.controls-section { display: flex; flex-direction: column; gap: 6px; }
+.controls-row { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 18px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  user-select: none;
+  font-size: 14px;
+}
+
+.chip input[type="checkbox"] { accent-color: #2563eb; }
+
+.controls-actions button {
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+.controls-actions button:hover { background: #f9fafb; }
+
+.popup-media { width: 240px; height: 140px; object-fit: cover; border-radius: 8px; display: block; margin-bottom: 8px; }
+.popup-title { margin: 0 0 6px 0; font-size: 16px; }
+.popup-desc { margin: 0 0 8px 0; font-size: 13px; color: #374151; }
+.legend { display: flex; gap: 10px; align-items: center; }
+.legend .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }

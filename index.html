@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İstanbul Tarih Katmanları (Proto)</title>
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <!-- MarkerCluster -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo">İ</div>
+        <div class="brand-text">
+          <div class="title">İstanbul Tarih Katmanları</div>
+          <div class="subtitle">Dijital Kültür Mirası Haritası</div>
+        </div>
+      </div>
+      <div id="controls" class="controls-grid">
+        <div class="controls-section">
+          <div class="controls-row"><strong>Dönemler:</strong></div>
+          <div class="controls-row" id="era-filters"></div>
+        </div>
+        <div class="controls-section">
+          <div class="controls-row"><strong>Durum:</strong></div>
+          <div class="controls-row" id="status-filters"></div>
+        </div>
+        <div class="controls-section controls-actions">
+          <label class="chip" style="background:transparent;border:0;padding:0;gap:8px;">
+            <strong>Harita modu:</strong>
+            <select id="basemapModeSelect">
+              <option value="auto">Otomatik (Döneme göre)</option>
+              <option value="osm">OSM (Varsayılan)</option>
+              <option value="positron">Carto Positron</option>
+              <option value="voyager">Carto Voyager</option>
+              <option value="terrain">Stamen Terrain</option>
+              <option value="toner">Stamen Toner</option>
+            </select>
+          </label>
+          <button id="resetFiltersBtn">Tümünü Göster</button>
+          <button id="zoomIstanbulBtn">İstanbul'a Yakınlaş</button>
+          <button id="zoomTurkeyBtn">Türkiye'ye Yakınlaş</button>
+          <a href="./admin.html"><button>Admin</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="map"></div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
